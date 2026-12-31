@@ -10,6 +10,8 @@ same logic, structural tests for the workflow JSON, and a script that runs every
    score, with a reply draft for a human to review. Hot leads alert sales and go into the CRM table, warm leads go
    into the CRM, support and billing open a helpdesk ticket, spam is dropped. Everything is logged.
 
+**Case study** (problem, build, screens and honest result): [aethonautomation.com/work/n8n-claude-lead-triage](https://aethonautomation.com/work/n8n-claude-lead-triage)
+
 ## The business problem
 
 Small teams running n8n find out about failures from a red dot in the executions list, or from a customer. Raw error
