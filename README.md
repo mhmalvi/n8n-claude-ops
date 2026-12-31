@@ -233,6 +233,10 @@ JS/Python parity of all four Code nodes under Node.js.
   `runner/spec.py` / `builder/js/` and regenerate rather than editing nodes in n8n.
 - Error Trigger only fires for production (trigger/webhook) executions, not manual test runs - that is n8n behaviour.
 
+## Packaged kits
+
+Ready-to-import n8n workflows for error alerts, lead capture and follow-up, each with a setup guide, are on our Gumroad store: [aaethon.gumroad.com](https://aaethon.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=n8n-claude-ops). Some are free.
+
 ## License
 
 MIT - see [LICENSE](LICENSE).
